@@ -7,7 +7,7 @@ y en el apartado de Tables haremos click derecho y Add New Table
 
 Ahora añadiremos lo necesario para que nuestra tabla vaya teniendo forma
 
-![](https://cdn.discordapp.com/attachments/616004065545158686/710951988992540803/creacion_de_tabla.png)
+![](https://cdn.discordapp.com/attachments/616004065545158686/710959297823244329/unknown.png)
 
 Cuando le damos al update nos debería salir esta ventana
 
