@@ -13,6 +13,6 @@ Cuando le damos al update nos debería salir esta ventana
 
 ![](https://cdn.discordapp.com/attachments/616004065545158686/710951990615867444/creacion_de_tabla2.png)
 
-Si el script nos ha salido sin errores es posible que no lo veamos en el SQL Server Object Explorer, por lo tanto solo debemos refrescar la información
+Si el script nos ha salido sin errores es posible que no veamos nuestra tabla en el SQL Server Object Explorer, por lo tanto solo debemos refrescar la información
 
 ![](https://i.gyazo.com/c325ca1507311c1e886228677ffb0cff.gif)
