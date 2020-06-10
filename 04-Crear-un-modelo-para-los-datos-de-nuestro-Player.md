@@ -6,4 +6,4 @@ El nombre que le daremos será PlayersApiModels
 
 El modelo en si es crear una clase pero en verdad serian los atributos de nuestro objeto Player
 
-![](https://cdn.discordapp.com/attachments/616004065545158686/715946029941522582/modeloPlayer.png)
+![](https://cdn.discordapp.com/attachments/616004065545158686/720242358997876856/unknown.png)
