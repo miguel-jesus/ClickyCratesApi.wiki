@@ -10,11 +10,11 @@ Ahora le asignamos un nombre al controller
 
 Nuestro primer EndPoint será un GET para obtener la información de nuestro Player
 
-![](https://cdn.discordapp.com/attachments/616004065545158686/711337145096339567/getPlayerInfo.png)
+![](https://cdn.discordapp.com/attachments/616004065545158686/720258001239539802/getPlayerInfo.png)
 
 El segundo EndPoint es un insert , por lo tanto si insertamos será un POST
 
-![](https://cdn.discordapp.com/attachments/616004065545158686/711342051240837130/insertNewPlayer.png)
+![](https://cdn.discordapp.com/attachments/616004065545158686/720258053995364393/insertNewPlayer.png)
 
 El tercer EndPoint es un GET para obtener información de los jugadores Online ,pero a diferencia del primer GET este nos devolverá una lista.
 
