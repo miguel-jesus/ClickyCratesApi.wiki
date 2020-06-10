@@ -20,6 +20,10 @@ El tercer EndPoint es un GET para obtener información de los jugadores Online ,
 
 ![](https://cdn.discordapp.com/attachments/616004065545158686/715966337742274650/playersInfo.png)
 
+El cuarto EndPoint es un GET para obtener información de los jugadores ,pero a diferencia del anterior nos devolverá una lista con todos los usuarios de la base de datos.
+
+![](https://cdn.discordapp.com/attachments/616004065545158686/720266139372093440/getPlayerList.png)
+
 Y el último EndPoint será para actualizar la información del usuario ,para poder controlar la hora que se conecta y si esta Online o no.Para ello usaremos un POST.
 
 ![](https://cdn.discordapp.com/attachments/616004065545158686/720264391949418636/updatePlayer.png)
