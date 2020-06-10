@@ -7,7 +7,7 @@ y en el apartado de Tables haremos click derecho y Add New Table
 
 Ahora añadiremos lo necesario para que nuestra tabla vaya teniendo forma
 
-![](https://cdn.discordapp.com/attachments/616004065545158686/715940038117949460/tablaPlayers.png)
+![](https://cdn.discordapp.com/attachments/616004065545158686/720241359297970276/PlayerScript.png)
 
 Cuando le damos al update nos debería salir esta ventana
 
