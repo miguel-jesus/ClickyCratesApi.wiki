@@ -22,4 +22,4 @@ El tercer EndPoint es un GET para obtener información de los jugadores Online ,
 
 Y el último EndPoint será para actualizar la información del usuario ,para poder controlar la hora que se conecta y si esta Online o no.Para ello usaremos un POST.
 
-![](https://cdn.discordapp.com/attachments/616004065545158686/715979042511257650/updatePlayer.png)
+![](https://cdn.discordapp.com/attachments/616004065545158686/720264157102080001/UpdateInfoPlayer.png)
